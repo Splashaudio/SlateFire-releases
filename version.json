@@ -1,9 +1,8 @@
 {
   "version": "0.3.2",
-  "versions": { "mac": "0.3.1" },
-  "notes": "SlateFire for Windows can now send its program over NDI.",
+  "notes": "SlateFire can now send its program over NDI.",
   "download": {
-    "mac": "https://github.com/Splashaudio/SlateFire-releases/releases/download/v0.3.1/SlateFire-mac-0.3.1.zip",
+    "mac": "https://github.com/Splashaudio/SlateFire-releases/releases/download/v0.3.2/SlateFire-mac-0.3.2.zip",
     "windows": "https://github.com/Splashaudio/SlateFire-releases/releases/download/v0.3.2/SlateFire-windows-0.3.2.zip"
   },
   "page": "https://github.com/Splashaudio/SlateFire-releases/releases/latest"
