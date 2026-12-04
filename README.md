@@ -1,6 +1,6 @@
 # SlateFire
 
-SlateFire is an app for firing video clips during live shows. Clips play full screen on a display, out of a Blackmagic device (UltraStudio, DeckLink), or both at once. You control it with the mouse, the keyboard, MIDI, OSC or RossTalk.
+SlateFire is an app for firing video clips during live shows. Clips play full screen on a display, out of a Blackmagic device (UltraStudio, DeckLink), as an NDI® source on the network, or all at once. You control it with the mouse, the keyboard, MIDI, OSC or RossTalk.
 
 **Download the latest version from [Releases](../../releases/latest).**
 
@@ -23,6 +23,10 @@ Once a day SlateFire checks whether a newer version is out (it downloads one sma
 ## Blackmagic output
 
 To output through a Blackmagic UltraStudio or DeckLink, install [Blackmagic Desktop Video](https://www.blackmagicdesign.com/support/family/capture-and-playback). On a Mac, also allow its system extension in System Settings ▸ Privacy & Security. Without it, SlateFire still works with display output only.
+
+## NDI output
+
+SlateFire can send its program picture and sound as an NDI source. Turn it on in Preferences ▸ Outputs. It needs the NDI Runtime, which NDI Tools installs: get it from [ndi.video](https://ndi.video/).
 
 ## Remote control
 
@@ -103,3 +107,7 @@ SlateFire receives MIDI from every connected device, including devices plugged i
 ## Licences
 
 The Windows version includes [FFmpeg](https://ffmpeg.org) libraries, licensed under the LGPL.
+
+Using SlateFire means agreeing to its licence agreement, which is in About SlateFire on Mac and Help ▸ Acknowledgements on Windows.
+
+NDI® is a registered trademark of Vizrt NDI AB ([ndi.video](https://ndi.video/)). Blackmagic Design, DeckLink, UltraStudio and Desktop Video are trademarks of Blackmagic Design Pty. Ltd. SlateFire is not made or endorsed by Vizrt NDI AB or Blackmagic Design.
