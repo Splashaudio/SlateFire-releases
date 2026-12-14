@@ -1,9 +1,9 @@
 {
-  "version": "0.3.2",
-  "notes": "SlateFire can now send its program over NDI.",
+  "version": "0.3.3",
+  "notes": "Windows looks more like the Mac app. New Undo/Redo, Duplicate clip, and frame-step and in/out keys in the editor.",
   "download": {
-    "mac": "https://github.com/Splashaudio/SlateFire-releases/releases/download/v0.3.2/SlateFire-mac-0.3.2.zip",
-    "windows": "https://github.com/Splashaudio/SlateFire-releases/releases/download/v0.3.2/SlateFire-windows-0.3.2.zip"
+    "mac": "https://github.com/Splashaudio/SlateFire-releases/releases/download/v0.3.3/SlateFire-mac-0.3.3.zip",
+    "windows": "https://github.com/Splashaudio/SlateFire-releases/releases/download/v0.3.3/SlateFire-windows-0.3.3.zip"
   },
   "page": "https://github.com/Splashaudio/SlateFire-releases/releases/latest"
 }
