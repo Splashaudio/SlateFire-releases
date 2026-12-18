@@ -8,7 +8,7 @@ SlateFire is an app for firing video clips during live shows. Clips play full sc
 
 - Needs macOS 14 or later on Apple silicon (M1 or newer).
 - Download `SlateFire-mac-<version>.zip` (for example `SlateFire-mac-0.1.0.zip`), unzip it, and move **SlateFire.app** to Applications.
-- The first time you open it, macOS may say it's from an unidentified developer. Right-click (or Control-click) the app, choose **Open**, then **Open** again. Or go to System Settings ▸ Privacy & Security and click **Open Anyway**.
+- From version 0.3.4 the app is signed and notarised by Apple and opens normally. Older versions (0.3.3 and earlier) are unsigned: the first time you open one, macOS may say it's from an unidentified developer. Right-click (or Control-click) the app, choose **Open**, then **Open** again. Or go to System Settings ▸ Privacy & Security and click **Open Anyway**.
 
 ## Windows
 
