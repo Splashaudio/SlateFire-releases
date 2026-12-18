@@ -1,9 +1,12 @@
 {
-  "version": "0.3.3",
-  "notes": "Windows looks more like the Mac app. New Undo/Redo, Duplicate clip, and frame-step and in/out keys in the editor.",
+  "version": "0.3.4",
+  "notes": "The Mac app is now signed and notarised by Apple, so it opens without a security warning.",
   "download": {
-    "mac": "https://github.com/Splashaudio/SlateFire-releases/releases/download/v0.3.3/SlateFire-mac-0.3.3.zip",
+    "mac": "https://github.com/Splashaudio/SlateFire-releases/releases/download/v0.3.4/SlateFire-mac-0.3.4.zip",
     "windows": "https://github.com/Splashaudio/SlateFire-releases/releases/download/v0.3.3/SlateFire-windows-0.3.3.zip"
+  },
+  "versions": {
+    "windows": "0.3.3"
   },
   "page": "https://github.com/Splashaudio/SlateFire-releases/releases/latest"
 }
